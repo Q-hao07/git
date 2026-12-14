@@ -1,0 +1,15 @@
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 日志与临时文件
+*.log
+*.tmp
+~$*
+
+# 环境与依赖
+.env
+node_modules/
+__pycache__/
+.venv/
